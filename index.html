@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Optimization Hub | Live Demo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            --panel-bg: rgba(30, 41, 59, 0.45);
+            --accent-primary: #6366f1;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.08);
+            --status-success: #10b981;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        body { background: var(--bg-gradient); min-height: 100vh; color: var(--text-main); display: flex; }
+        .sidebar { width: 260px; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(20px); border-right: 1px solid var(--border-color); padding: 2rem 1.5rem; position: fixed; height: 100vh; }
+        .sidebar-brand { font-size: 1.5rem; font-weight: 700; background: linear-gradient(to right, #6366f1, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 2.5rem; display: flex; align-items: center; gap: 0.5rem; }
+        .main-content { margin-left: 260px; flex: 1; padding: 2rem 2.5rem; max-width: 1400px; }
+        .dashboard-panel { background: var(--panel-bg); border: 1px solid var(--border-color); border-radius: 24px; padding: 2rem; margin-top: 1.5rem; }
+        .btn-ai { background: linear-gradient(135deg, #a855f7 0%, #6366f1 100%); color: white; border: none; padding: 0.75rem 1.25rem; border-radius: 12px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3); }
+        .allocation-card { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; background: rgba(15, 23, 42, 0.3); padding: 1.5rem; border-radius: 16px; border: 1px solid var(--border-color); margin-top: 1rem; }
+        .ai-result-box { display: none; background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(168, 85, 247, 0.4); border-radius: 12px; padding: 1rem; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-brand"><i class="fa-solid fa-brain-circuit"></i> NextGen AI</div>
+        <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: -2rem; margin-bottom: 2rem;"><i class="fa-solid fa-cloud"></i> GitHub Server Mode</p>
+        <div style="color: var(--text-muted); font-size: 0.9rem;">
+            <p style="margin-bottom: 0.5rem;"><strong style="color: white;">Active Node:</strong> Admin panel</p>
+            <p><i class="fa-solid fa-circle" style="color: var(--status-success); font-size: 0.7rem;"></i> LocalStorage Matrix Active</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h1 style="font-size: 1.75rem; font-weight: 700;">AI Optimization Core</h1>
+            <p style="color: var(--text-muted); font-size: 0.875rem;">Interactive presentation sandbox powered directly via GitHub deployment layers.</p>
+        </header>
+
+        <section class="dashboard-panel">
+            <h2 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Unassigned Production Backlog</h2>
+            
+            <div class="allocation-card">
+                <div>
+                    <span style="font-size: 0.75rem; font-weight: 600; color: var(--accent-primary);">CORE OPERATIONAL INFRASTRUCTURE</span>
+                    <h3 style="margin: 0.25rem 0;">Optimize Core Database Routing Model</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1rem;">Refactor schema loops to support structured data mapping vectors across endpoints.</p>
+                    <p style="font-size: 0.85rem;">Required Skill: <code style="color: #c084fc;">PHP Backend Frameworks</code></p>
+                </div>
+                <div>
+                    <button class="btn-ai" onclick="runLiveDemoAllocation()">
+                        <i class="fa-solid fa-microchip-ai"></i> Run AI Optimization Matrix
+                    </button>
+
+                    <div class="ai-result-box" id="demoResult">
+                        <h4 style="color: var(--status-success); margin-bottom: 0.25rem;"><i class="fa-solid fa-circle-check"></i> Recommended Node: Dhulasinath</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">Matches capability requirements perfectly with minimal current active workload variance vectors.</p>
+                        <button class="btn-ai" style="background: var(--status-success); box-shadow: none; width: 100%; justify-content: center;" onclick="alert('Assignment locked successfully! Local Matrix sync complete.')">Accept & Route Assignment</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function runLiveDemoAllocation() {
+            const resBox = document.getElementById('demoResult');
+            resBox.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
